@@ -1,0 +1,15 @@
+<div class="container">
+    <h1>Lista de produtos</h1>
+
+    <div class="produtos">
+        @for (item of produtos; track $index) {
+            <div class="card">
+                <h2>{{item.nome}}</h2>
+                <img [src]="item.imagem" [alt]="item.nome">
+                <p class="valor">{{item.valor | number: '1.2-2' }}</p>
+                <button>Add to cart</button>
+            </div>
+        }
+    </div>
+
+</div>
